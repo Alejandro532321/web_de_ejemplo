@@ -1,0 +1,18 @@
+[
+    {
+        "id": "1",
+        "Fecha": "41934",
+        "Producto": "Pdto001",
+        "comprador": "Pepe",
+        "unidades": "5",
+        "importe": "5.50"
+    },
+    {
+        "id": "2",
+        "Fecha": "41895",
+        "Producto": "Pdto002",
+        "comprador": "Ana",
+        "unidades": "11",
+        "importe": "12,10"
+    }
+]
